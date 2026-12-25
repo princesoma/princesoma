@@ -9,7 +9,7 @@
 
 <p align="center"
   
-me‎ ‎ ‎ ‎ ‎ ‎ ‎ ‎ ·‎ ‎ ‎ ‎ ‎ ‎ ‎ and‎‎ ‎ ‎ ‎ ‎ ‎ ‎ ‎ ·‎ ‎ ‎ ‎ ‎ ‎ ‎ my‎‎ ‎ ‎ ‎ ‎ ‎ ‎ ‎ ·‎ ‎ ‎ ‎ ‎ ‎ ‎ [beloved](https://rentry.co/fururize)
+check out my [nottie](https://nottie.cc/user/Nati) profile!
 
 <p align="center"
   
