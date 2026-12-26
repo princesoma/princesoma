@@ -9,7 +9,7 @@
 
 <p align="center"
   
-check out my [nottie](https://nottie.cc/user/Nati) profile!
+check out my [nottie](https://nottie.cc/postal) page!
 
 <p align="center"
   
